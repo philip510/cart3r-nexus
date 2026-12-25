@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CART3R NEXUS - Virtual Phone Lab</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #090a0d;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  background: #111318;
+  border-bottom: 2px solid #ff3448;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+header span { color: #ff3448; }
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 18px;
+}
+
+h1 { font-size: 36px; }
+h1 span { color: #ff3448; }
+
+.subtitle { color: #aaa; line-height: 1.6; }
+
+button {
+  background: #ff3448;
+  color: white;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.phone-card {
+  background: #151820;
+  border: 1px solid #30343e;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+}
+
+.phone-card h2 { font-size: 18px; }
+
+.screen {
+  width: 85px;
+  height: 115px;
+  border: 3px solid #555;
+  border-radius: 15px;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-size: 11px;
+}
+
+.status {
+  color: #ffbf69;
+  font-size: 12px;
+}
+
+.note {
+  margin-top: 22px;
+  padding: 15px;
+  border: 1px solid #63303a;
+  border-radius: 10px;
+  color: #ccc;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  padding: 25px;
+}
+
+@media(max-width:600px) {
+  .grid { grid-template-columns: 1fr; }
+  h1 { font-size: 30px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  CART3R <span>NEXUS</span>
+</header>
+
+<main>
+
+<p style="color:#ff3448">
+  PERSONAL ANDROID TESTING LAB
+</p>
+
+<h1>
+  Your Virtual Phone<br>
+  <span>Command Center</span>
+</h1>
+
+<p class="subtitle">
+  Manage four Android testing devices
+  from one dashboard.
+</p>
+
+<button onclick="refreshDevices()">
+  Refresh Devices
+</button>
+
+<section class="grid">
+
+<div class="phone-card">
+<h2>Virtual Phone 01</h2>
+<div class="status">NOT CONNECTED</div>
+<div class="screen">ANDROID 01</div>
+</div>
+
+<div class="phone-card">
+<h2>Virtual Phone 02</h2>
+<div class="status">NOT CONNECTED</div>
+<div class="screen">ANDROID 02</div>
+</div>
+
+<div class="phone-card">
+<h2>Virtual Phone 03</h2>
+<div class="status">NOT CONNECTED</div>
+<div class="screen">ANDROID 03</div>
+</div>
+
+<div class="phone-card">
+<h2>Virtual Phone 04</h2>
+<div class="status">NOT CONNECTED</div>
+<div class="screen">ANDROID 04</div>
+</div>
+
+</section>
+
+<div class="note">
+<strong>System information</strong><br>
+This is the dashboard interface only.
+Live Android screens and remote controls
+require a separate emulator and secure
+device-control server.
+</div>
+
+</main>
+
+<footer>
+CART3R NEXUS · VIRTUAL PHONE LAB
+</footer>
+
+<script>
+function refreshDevices() {
+  alert(
+    "No Android devices connected yet."
+  );
+}
+</script>
+
+</body>
+</html>
